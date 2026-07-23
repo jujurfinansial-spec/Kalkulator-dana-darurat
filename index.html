@@ -12,8 +12,8 @@
     --text: #1a1a18; --text2: #6b6b67; --text3: #9b9b96;
     --border: rgba(0,0,0,0.10); --border2: rgba(0,0,0,0.18);
     --radius-md: 8px; --radius-lg: 12px; --radius-xl: 16px;
-    --purple-50:  #EEEDFE; --purple-200: #AFA9EC; --purple-400: #7F77DD;
-    --purple-600: #534AB7; --purple-800: #3C3489; --purple-900: #26215C;
+    --emerald-50:  #E3F2ED; --emerald-200: #86BFAE; --emerald-400: #0B5C4E;
+    --emerald-600: #094A3F; --emerald-800: #073D34; --emerald-900: #052A23;
     --green-50:  #EAF3DE; --green-400: #639922; --green-600: #3B6D11; --green-border: #97C459;
     --amber-50:  #FAEEDA; --amber-600: #854F0B; --amber-border: #EF9F27;
     --red-50:    #FCEBEB; --red-600:   #A32D2D; --red-border:   #F09595;
@@ -25,8 +25,8 @@
       --bg: #1e1e1c; --bg2: #2a2a27; --bg3: #232320;
       --text: #f0efe9; --text2: #a0a09a; --text3: #6b6b67;
       --border: rgba(255,255,255,0.10); --border2: rgba(255,255,255,0.20);
-      --purple-50: #26215C; --purple-200: #534AB7; --purple-400: #7F77DD;
-      --purple-600: #AFA9EC; --purple-800: #CECBF6; --purple-900: #EEEDFE;
+      --emerald-50: #0E2621; --emerald-200: #1F7A64; --emerald-400: #2FAF8F;
+      --emerald-600: #6FCBB0; --emerald-800: #A8E0CF; --emerald-900: #E3F2ED;
       --green-50: #173404; --green-400: #97C459; --green-600: #C0DD97; --green-border: #3B6D11;
       --amber-50: #412402; --amber-600: #FAC775; --amber-border: #854F0B;
       --red-50: #501313; --red-600: #F7C1C1; --red-border: #A32D2D;
@@ -75,7 +75,7 @@
   input[type="number"] { width: 160px; text-align: right; -moz-appearance: textfield; }
   input[type="number"]::-webkit-outer-spin-button,
   input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
-  input[type="number"]:focus, select:focus { outline: none; border-color: var(--purple-400); }
+  input[type="number"]:focus, select:focus { outline: none; border-color: var(--emerald-400); }
   select { min-width: 200px; cursor: pointer; }
 
   .mul-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
@@ -85,26 +85,26 @@
     transition: all .15s;
   }
   .mul-btn:hover { background: var(--bg3); }
-  .mul-btn.active { background: var(--purple-50); border-color: var(--purple-200); }
+  .mul-btn.active { background: var(--emerald-50); border-color: var(--emerald-200); }
   .mul-btn-title { font-size: 14px; font-weight: 600; color: var(--text); }
-  .mul-btn.active .mul-btn-title { color: var(--purple-800); }
+  .mul-btn.active .mul-btn-title { color: var(--emerald-800); }
   .mul-btn-sub { font-size: 11px; color: var(--text3); margin-top: 3px; }
-  .mul-btn.active .mul-btn-sub { color: var(--purple-400); }
+  .mul-btn.active .mul-btn-sub { color: var(--emerald-400); }
   .mul-tip { font-size: 12px; color: var(--text3); line-height: 1.5; margin-top: 4px; }
 
   .target-box {
-    background: var(--purple-50); border: 0.5px solid var(--purple-200);
+    background: var(--emerald-50); border: 0.5px solid var(--emerald-200);
     border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1rem;
     display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
   }
-  .target-item-label { font-size: 11px; font-weight: 600; color: var(--purple-600); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
-  .target-amount { font-size: 26px; font-weight: 700; color: var(--purple-800); }
-  .target-sub { font-size: 12px; color: var(--purple-400); margin-top: 3px; }
+  .target-item-label { font-size: 11px; font-weight: 600; color: var(--emerald-600); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+  .target-amount { font-size: 26px; font-weight: 700; color: var(--emerald-800); }
+  .target-sub { font-size: 12px; color: var(--emerald-400); margin-top: 3px; }
 
   .prog-wrap { margin-top: 8px; }
   .prog-track { height: 10px; background: rgba(0,0,0,0.08); border-radius: 5px; overflow: hidden; margin-bottom: 6px; }
-  .prog-fill { height: 100%; border-radius: 5px; background: var(--purple-400); transition: width .4s; }
-  .prog-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--purple-600); }
+  .prog-fill { height: 100%; border-radius: 5px; background: var(--emerald-400); transition: width .4s; }
+  .prog-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--emerald-600); }
 
   .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 1rem; }
   .metric { background: var(--bg2); border-radius: var(--radius-md); padding: 12px 14px; }
@@ -114,7 +114,7 @@
 
   .slider-row { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
   .slider-row label { font-size: 13px; color: var(--text2); flex: 0 0 180px; }
-  input[type="range"] { flex: 1; height: 4px; accent-color: var(--purple-400); cursor: pointer; }
+  input[type="range"] { flex: 1; height: 4px; accent-color: var(--emerald-400); cursor: pointer; }
   .slider-val { font-size: 14px; font-weight: 600; color: var(--text); min-width: 48px; text-align: right; }
 
   .tl-row {
@@ -126,7 +126,7 @@
   .tl-row:last-child { border-bottom: none; }
   .tl-bulan { color: var(--text2); }
   .tl-track { height: 6px; background: var(--bg2); border-radius: 3px; overflow: hidden; }
-  .tl-fill { height: 100%; border-radius: 3px; background: var(--purple-400); transition: width .3s; }
+  .tl-fill { height: 100%; border-radius: 3px; background: var(--emerald-400); transition: width .3s; }
   .tl-amt { text-align: right; font-weight: 600; color: var(--text); }
   .tl-pct { text-align: right; font-size: 11px; color: var(--text3); }
   .tl-done .tl-bulan, .tl-done .tl-amt { color: var(--green-600); }
@@ -143,7 +143,7 @@
   .tip-body { font-size: 12px; color: var(--text2); line-height: 1.5; }
 
   .footer { text-align: center; margin-top: 2rem; font-size: 12px; color: var(--text3); }
-  .footer a { color: var(--purple-400); text-decoration: none; }
+  .footer a { color: var(--emerald-400); text-decoration: none; }
   .footer a:hover { text-decoration: underline; }
 
   @media (max-width: 540px) {
@@ -188,6 +188,7 @@
         <input type="number" id="pengeluaran" value="3500000" min="0" step="100000" oninput="update()">
       </div>
     </div>
+    <p class="mul-tip" id="pengeluaran-hint" style="margin:-6px 0 4px;"></p>
     <div class="row">
       <div class="row-label">
         <span>Status pekerjaan</span>
@@ -324,6 +325,7 @@
 
   <div class="footer">
     Tool #3 dari 4 · Dibuat oleh <a href="https://youtube.com/@jujurfinansial" target="_blank">Jujur Finansial</a> · Gratis untuk viewers 🙌
+    <br><span style="opacity:.8">🔒 Data kamu cuma tersimpan di browser ini — nggak dikirim atau disimpan di server kami.</span>
   </div>
 
 </div>
@@ -335,6 +337,22 @@
     if (n >= 1e6) return 'Rp\u00a0' + (n/1e6).toFixed(1) + ' jt';
     return fmt(n);
   };
+
+  // === Jujur Finansial: shared data (localStorage, 1 origin dipakai semua tool) ===
+  const JF_KEY = 'jf_data';
+  function jfLoad() {
+    try {
+      const raw = localStorage.getItem(JF_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (e) { return {}; }
+  }
+  function jfSave(section, data) {
+    try {
+      const all = jfLoad();
+      all[section] = Object.assign({}, all[section] || {}, data, { updated_at: new Date().toISOString() });
+      localStorage.setItem(JF_KEY, JSON.stringify(all));
+    } catch (e) { /* storage penuh/nonaktif -> tool tetap jalan normal tanpa simpan */ }
+  }
 
   const MULTIPLIERS = [
     { val: 3,  label: '3 bulan',  sub: 'Minimum aman' },
@@ -350,6 +368,35 @@
   };
 
   let activeMul = 6;
+
+  function loadSavedInputs() {
+    const all = jfLoad();
+    const d = all.dana_darurat;
+    if (d) {
+      if (d.pengeluaran != null) document.getElementById('pengeluaran').value = d.pengeluaran;
+      if (d.ada != null) document.getElementById('ada').value = d.ada;
+      if (d.setor != null) document.getElementById('setor').value = d.setor;
+      if (d.status != null) document.getElementById('status').value = d.status;
+      if (d.sim_bulan != null) document.getElementById('sim-bulan').value = d.sim_bulan;
+      return d.active_mul; // diterapkan setelah setStatus() jalan, biar nggak ketiban reset
+    }
+    // belum pernah pakai tool ini -> saranin pengeluaran dari data riil (Tool 2), fallback estimasi (Tool 1)
+    const p = all.pengeluaran;
+    const g = all.gaji;
+    let saran = null, sumber = null;
+    if (p && p.rata_rata_bulanan > 0) {
+      saran = Math.round(p.rata_rata_bulanan);
+      sumber = 'Tracker Pengeluaran kamu (rata-rata riil)';
+    } else if (g && ((g.total_fixed || 0) + (g.total_var || 0) > 0)) {
+      saran = Math.round((g.total_fixed || 0) + (g.total_var || 0));
+      sumber = 'Kalkulator Gaji kamu (estimasi)';
+    }
+    if (saran) {
+      document.getElementById('pengeluaran').value = saran;
+      document.getElementById('pengeluaran-hint').textContent = 'Disarankan dari ' + sumber + ': ' + fmtS(saran) + ' — boleh diubah.';
+    }
+    return null;
+  }
 
   function buildMulGrid() {
     document.getElementById('mul-grid').innerHTML = MULTIPLIERS.map(m => `
@@ -380,6 +427,19 @@
     const kurang  = Math.max(0, target - ada);
     const progPct = target > 0 ? Math.min(Math.round((ada / target) * 100), 100) : 0;
     const bulanNeeded = setor > 0 && kurang > 0 ? Math.ceil(kurang / setor) : null;
+
+    // Simpan state sendiri + status pencapaian -> dibaca Tool 4 (Planner Investasi)
+    jfSave('dana_darurat', {
+      pengeluaran: pengeluaran,
+      ada: ada,
+      setor: setor,
+      status: document.getElementById('status').value,
+      active_mul: activeMul,
+      sim_bulan: simBulan,
+      target: target,
+      kurang: kurang,
+      tercapai: ada >= target
+    });
 
     document.getElementById('t-target').textContent = fmtS(target);
     document.getElementById('t-bulan').textContent  = activeMul + ' bulan pengeluaran';
@@ -442,9 +502,9 @@
       vbody.style.color  = 'var(--green-600)';
       vbody.textContent  = 'Selamat! Dana darurat ' + activeMul + ' bulan (' + fmtS(target) + ') sudah terkumpul. Simpan di rekening terpisah atau reksa dana pasar uang yang mudah dicairkan. Sekarang kamu bisa fokus ke investasi jangka panjang.';
     } else if (progPct >= 50) {
-      vbox.style.cssText = 'border-radius:12px;padding:1rem 1.25rem;margin-top:1rem;border:0.5px solid var(--purple-200);background:var(--purple-50);';
-      vtitle.style.color = 'var(--purple-800)'; vtitle.textContent = '💜 Sudah separuh jalan — terus konsisten!';
-      vbody.style.color  = 'var(--purple-600)';
+      vbox.style.cssText = 'border-radius:12px;padding:1rem 1.25rem;margin-top:1rem;border:0.5px solid var(--emerald-200);background:var(--emerald-50);';
+      vtitle.style.color = 'var(--emerald-800)'; vtitle.textContent = '💚 Sudah separuh jalan — terus konsisten!';
+      vbody.style.color  = 'var(--emerald-600)';
       vbody.textContent  = 'Sudah terkumpul ' + fmtS(ada) + ' (' + progPct + '% dari target). Kurang ' + fmtS(kurang) + ' lagi.' + (bulanNeeded ? ' Dengan setoran ' + fmt(setor) + '/bulan, target tercapai dalam ' + bulanNeeded + ' bulan.' : ' Isi rencana setoran untuk lihat estimasi waktu.');
     } else if (progPct > 0) {
       vbox.style.cssText = 'border-radius:12px;padding:1rem 1.25rem;margin-top:1rem;border:0.5px solid var(--amber-border);background:var(--amber-50);';
@@ -459,8 +519,10 @@
     }
   }
 
+  const savedActiveMul = loadSavedInputs();
   buildMulGrid();
   setStatus();
+  if (savedActiveMul) { activeMul = savedActiveMul; buildMulGrid(); update(); }
 </script>
 </body>
 </html>
